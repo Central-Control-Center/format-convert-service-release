@@ -59,7 +59,7 @@
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=fe45146ebb">
+<link rel="stylesheet" href="../assets/site.css?v=6a7ad1b85a">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Converter","operatingSystem":"macOS (Apple Silicon)","applicationCategory":"MultimediaApplication","description":"Convierte fotos, archivos de diseño y vídeos en tu Mac. Arrastra los archivos, elige un formato y el resultado se guarda junto al original. No se sube nada. Gratis por ahora.","softwareVersion":"0.1.0","downloadUrl":"https://github.com/Central-Control-Center/format-convert-service-release/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"es"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Es gratis?","acceptedAnswer":{"@type":"Answer","text":"Sí, es gratis por ahora."}},{"@type":"Question","name":"¿Se envían mis archivos a algún sitio?","acceptedAnswer":{"@type":"Answer","text":"No. Todas las conversiones se hacen en tu Mac y la app no envía tus archivos a ningún sitio. No hay registro ni inicio de sesión."}},{"@type":"Question","name":"¿Veré un aviso al abrirla por primera vez?","acceptedAnswer":{"@type":"Answer","text":"No. Está firmada con un Developer ID y notarizada por Apple, así que se abre al momento. Puedes comprobar la descarga con el archivo SHA256SUMS.txt de la versión."}},{"@type":"Question","name":"¿Funciona en Windows o en Mac con Intel?","acceptedAnswer":{"@type":"Answer","text":"Todavía no. Por ahora hay una app para Mac con Apple Silicon y la CLI para macOS y Linux."}},{"@type":"Question","name":"Mi archivo de Illustrator (AI) no se convierte.","acceptedAnswer":{"@type":"Answer","text":"Solo se pueden convertir los archivos AI guardados con la opción «Crear archivo compatible con PDF». Vuelve a guardarlo en Illustrator con esa opción activada."}},{"@type":"Question","name":"¿Cómo recibo las actualizaciones?","acceptedAnswer":{"@type":"Answer","text":"Las nuevas versiones aparecen en esta página y en la de versiones. Aún no hay actualizaciones automáticas."}},{"@type":"Question","name":"¿Cómo informo de un problema?","acceptedAnswer":{"@type":"Answer","text":"Abre una incidencia (issue) en el repositorio de GitHub."}}]}]</script>
 
 </head>
@@ -183,11 +183,14 @@
         <div class="code"><pre><code>mkdir -p ~/.local/bin
 curl -fsSL -o ~/.local/bin/converter \
   https://github.com/Central-Control-Center/format-convert-service-release/releases/latest/download/converter
-chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" data-copied="Copiado">Copiar</button></div>
-        <div class="code"><pre><code>converter ~/photo.heic -to png
-converter ./photos -to webp
-converter formats heic
-converter lang es</code></pre></div>
+chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" aria-label="Copiar" title="Copiar" data-copied="Copiado"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></div>
+        <ul class="code code-lines">
+          <li><code>converter ~/photo.heic -to png</code><button class="copy" type="button" aria-label="Copiar" title="Copiar" data-copied="Copiado"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter ./photos -to webp</code><button class="copy" type="button" aria-label="Copiar" title="Copiar" data-copied="Copiado"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter formats heic</code><button class="copy" type="button" aria-label="Copiar" title="Copiar" data-copied="Copiado"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter lang es</code><button class="copy" type="button" aria-label="Copiar" title="Copiar" data-copied="Copiado"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+        </ul>
+        <p class="visually-hidden" aria-live="polite" data-copy-status></p>
         <p class="small">El vídeo usa el FFmpeg de la app Converter instalada o el ffmpeg de tu PATH. Las entradas HEIC, PSD, PDF y AI solo funcionan en macOS.</p>
       </div>
     </div>
@@ -231,6 +234,6 @@ converter lang es</code></pre></div>
     <p class="legal">© 2026 Converter · El FFmpeg incluido en la app se distribuye bajo la GNU GPL v3. La compilación exacta y los enlaces al código fuente están en las notas de la versión. Este sitio no usa cookies.</p>
   </div>
 </footer>
-<script src="../assets/site.js?v=fe45146ebb" defer></script>
+<script src="../assets/site.js?v=6a7ad1b85a" defer></script>
 </body>
 </html>

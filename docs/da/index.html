@@ -59,7 +59,7 @@
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=fe45146ebb">
+<link rel="stylesheet" href="../assets/site.css?v=6a7ad1b85a">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Converter","operatingSystem":"macOS (Apple Silicon)","applicationCategory":"MultimediaApplication","description":"Konvertér fotos, designfiler og videoer direkte på din Mac. Træk filerne ind, vælg et format, og resultatet gemmes ved siden af originalen. Intet uploades. Gratis indtil videre.","softwareVersion":"0.1.0","downloadUrl":"https://github.com/Central-Control-Center/format-convert-service-release/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"da"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Er det gratis?","acceptedAnswer":{"@type":"Answer","text":"Ja, det er gratis indtil videre."}},{"@type":"Question","name":"Bliver mine filer sendt nogen steder hen?","acceptedAnswer":{"@type":"Answer","text":"Nej. Al konvertering sker på din Mac, og appen sender ikke dine filer nogen steder hen. Ingen tilmelding eller login."}},{"@type":"Question","name":"Får jeg en advarsel, første gang jeg åbner den?","acceptedAnswer":{"@type":"Answer","text":"Nej. Den er signeret med et Developer ID og notariseret af Apple, så den åbner med det samme. Du kan tjekke filen med SHA256SUMS.txt i versionen."}},{"@type":"Question","name":"Virker den på Windows eller Intel-Mac?","acceptedAnswer":{"@type":"Answer","text":"Ikke endnu. Lige nu findes appen til Mac med Apple Silicon og CLI til macOS og Linux."}},{"@type":"Question","name":"Min Illustrator-fil (AI) kan ikke konverteres.","acceptedAnswer":{"@type":"Answer","text":"Kun AI-filer, der er gemt med indstillingen “Opret PDF-kompatibel fil”, kan konverteres. Gem den igen i Illustrator med indstillingen slået til."}},{"@type":"Question","name":"Hvordan får jeg opdateringer?","acceptedAnswer":{"@type":"Answer","text":"Nye versioner kommer på denne side og på versionssiden. Automatiske opdateringer findes ikke endnu."}},{"@type":"Question","name":"Hvordan rapporterer jeg et problem?","acceptedAnswer":{"@type":"Answer","text":"Opret et issue i GitHub-repositoriet."}}]}]</script>
 
 </head>
@@ -183,11 +183,14 @@
         <div class="code"><pre><code>mkdir -p ~/.local/bin
 curl -fsSL -o ~/.local/bin/converter \
   https://github.com/Central-Control-Center/format-convert-service-release/releases/latest/download/converter
-chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" data-copied="Kopieret">Kopiér</button></div>
-        <div class="code"><pre><code>converter ~/photo.heic -to png
-converter ./photos -to webp
-converter formats heic
-converter lang da</code></pre></div>
+chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" aria-label="Kopiér" title="Kopiér" data-copied="Kopieret"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></div>
+        <ul class="code code-lines">
+          <li><code>converter ~/photo.heic -to png</code><button class="copy" type="button" aria-label="Kopiér" title="Kopiér" data-copied="Kopieret"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter ./photos -to webp</code><button class="copy" type="button" aria-label="Kopiér" title="Kopiér" data-copied="Kopieret"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter formats heic</code><button class="copy" type="button" aria-label="Kopiér" title="Kopiér" data-copied="Kopieret"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter lang da</code><button class="copy" type="button" aria-label="Kopiér" title="Kopiér" data-copied="Kopieret"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+        </ul>
+        <p class="visually-hidden" aria-live="polite" data-copy-status></p>
         <p class="small">Video bruger FFmpeg fra den installerede Converter-app eller ffmpeg i din PATH. HEIC, PSD, PDF og AI som input virker kun på macOS.</p>
       </div>
     </div>
@@ -231,6 +234,6 @@ converter lang da</code></pre></div>
     <p class="legal">© 2026 Converter · Den FFmpeg, der følger med appen, er licenseret under GNU GPL v3. Den præcise version og links til kildekoden står i versionsnoterne. Dette website bruger ikke cookies.</p>
   </div>
 </footer>
-<script src="../assets/site.js?v=fe45146ebb" defer></script>
+<script src="../assets/site.js?v=6a7ad1b85a" defer></script>
 </body>
 </html>

@@ -59,7 +59,7 @@
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=fe45146ebb">
+<link rel="stylesheet" href="../assets/site.css?v=6a7ad1b85a">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Converter","operatingSystem":"macOS (Apple Silicon)","applicationCategory":"MultimediaApplication","description":"Pretvarajte fotografije, dizajnerske datoteke i videozapise na Macu. Povucite datoteke, odaberite format i rezultati se spremaju pokraj izvornika. Ništa se ne učitava. Zasad besplatno.","softwareVersion":"0.1.0","downloadUrl":"https://github.com/Central-Control-Center/format-convert-service-release/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"hr"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Je li besplatno?","acceptedAnswer":{"@type":"Answer","text":"Da, zasad je besplatno."}},{"@type":"Question","name":"Šalju li se moje datoteke negdje?","acceptedAnswer":{"@type":"Answer","text":"Ne. Svaka pretvorba odvija se na vašem Macu i aplikacija nikamo ne šalje vaše datoteke. Nema registracije ni prijave."}},{"@type":"Question","name":"Hoću li vidjeti upozorenje pri prvom otvaranju?","acceptedAnswer":{"@type":"Answer","text":"Ne. Potpisana je Developer ID-om i ovjerio ju je Apple pa se odmah otvara. Preuzimanje možete provjeriti pomoću SHA256SUMS.txt u izdanju."}},{"@type":"Question","name":"Radi li na Windowsima ili Intel Macovima?","acceptedAnswer":{"@type":"Answer","text":"Još ne. Zasad postoje aplikacija za Mac s Apple Siliconom i CLI za macOS i Linux."}},{"@type":"Question","name":"Moja Illustrator (AI) datoteka se ne pretvara.","acceptedAnswer":{"@type":"Answer","text":"Mogu se pretvoriti samo AI datoteke spremljene s opcijom \"kompatibilno s PDF-om\". Ponovno je spremite u Illustratoru s uključenom opcijom."}},{"@type":"Question","name":"Kako dobivam ažuriranja?","acceptedAnswer":{"@type":"Answer","text":"Nove verzije pojavljuju se na ovoj stranici i na stranici izdanja. Automatskih ažuriranja još nema."}},{"@type":"Question","name":"Kako prijaviti problem?","acceptedAnswer":{"@type":"Answer","text":"Otvorite issue u GitHub repozitoriju."}}]}]</script>
 
 </head>
@@ -183,11 +183,14 @@
         <div class="code"><pre><code>mkdir -p ~/.local/bin
 curl -fsSL -o ~/.local/bin/converter \
   https://github.com/Central-Control-Center/format-convert-service-release/releases/latest/download/converter
-chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" data-copied="Kopirano">Kopiraj</button></div>
-        <div class="code"><pre><code>converter ~/photo.heic -to png
-converter ./photos -to webp
-converter formats heic
-converter lang hr</code></pre></div>
+chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" aria-label="Kopiraj" title="Kopiraj" data-copied="Kopirano"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></div>
+        <ul class="code code-lines">
+          <li><code>converter ~/photo.heic -to png</code><button class="copy" type="button" aria-label="Kopiraj" title="Kopiraj" data-copied="Kopirano"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter ./photos -to webp</code><button class="copy" type="button" aria-label="Kopiraj" title="Kopiraj" data-copied="Kopirano"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter formats heic</code><button class="copy" type="button" aria-label="Kopiraj" title="Kopiraj" data-copied="Kopirano"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter lang hr</code><button class="copy" type="button" aria-label="Kopiraj" title="Kopiraj" data-copied="Kopirano"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+        </ul>
+        <p class="visually-hidden" aria-live="polite" data-copy-status></p>
         <p class="small">Video koristi FFmpeg iz instalirane aplikacije Converter ili ffmpeg iz PATH-a. HEIC, PSD, PDF i AI ulaz rade samo na macOS-u.</p>
       </div>
     </div>
@@ -231,6 +234,6 @@ converter lang hr</code></pre></div>
     <p class="legal">© 2026 Converter · FFmpeg isporučen s aplikacijom licenciran je pod GNU GPL v3. Točan build i poveznice na izvorni kod nalaze se u bilješkama o izdanju. Ova stranica ne koristi kolačiće.</p>
   </div>
 </footer>
-<script src="../assets/site.js?v=fe45146ebb" defer></script>
+<script src="../assets/site.js?v=6a7ad1b85a" defer></script>
 </body>
 </html>

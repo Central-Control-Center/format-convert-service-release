@@ -59,7 +59,7 @@
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
-<link rel="stylesheet" href="./assets/site.css?v=fe45146ebb">
+<link rel="stylesheet" href="./assets/site.css?v=6a7ad1b85a">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Converter","operatingSystem":"macOS (Apple Silicon)","applicationCategory":"MultimediaApplication","description":"Convert photos, design files and videos on your Mac. Drag files in, pick a format, and results are saved next to the originals. Nothing is uploaded. Free for now.","softwareVersion":"0.1.0","downloadUrl":"https://github.com/Central-Control-Center/format-convert-service-release/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"en"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes, it's free for now."}},{"@type":"Question","name":"Are my files sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Every conversion happens on your Mac, and the app doesn't send your files anywhere. There's no sign-up or login."}},{"@type":"Question","name":"Will I see a warning when I first open it?","acceptedAnswer":{"@type":"Answer","text":"No. It's signed with a Developer ID and notarized by Apple, so it opens right away. You can check the download against SHA256SUMS.txt in the release."}},{"@type":"Question","name":"Does it run on Windows or Intel Macs?","acceptedAnswer":{"@type":"Answer","text":"Not yet. For now there's the Apple Silicon Mac app and the CLI for macOS and Linux."}},{"@type":"Question","name":"My Illustrator (AI) file won't convert.","acceptedAnswer":{"@type":"Answer","text":"Only AI files saved with the \"PDF compatible\" option can be converted. Save it again in Illustrator with that option on."}},{"@type":"Question","name":"How do I get updates?","acceptedAnswer":{"@type":"Answer","text":"New versions appear on this page and on the releases page. There are no automatic updates yet."}},{"@type":"Question","name":"How do I report a problem?","acceptedAnswer":{"@type":"Answer","text":"Open an issue in the GitHub repository."}}]}]</script>
 <script>(function(){try{var C=["en","ko","ja","zh-Hans","zh-Hant","es","fr","de","it","pt-BR","pt-PT","ru","uk","pl","nl","sv","da","nb","fi","tr","cs","sk","hu","ro","hr","el","ca","he","ar","hi","th","vi","id","ms"];var s=localStorage.getItem("converter.lang");function m(t){t=String(t||"");var l=t.toLowerCase();if(C.indexOf(t)>=0)return t;if(/^zh-(tw|hk|mo)|hant/.test(l))return"zh-Hant";if(/^zh/.test(l))return"zh-Hans";if(/^pt-br/.test(l))return"pt-BR";if(/^pt/.test(l))return"pt-PT";if(/^(nb|nn|no)\b/.test(l))return"nb";var p=l.split("-")[0];for(var i=0;i<C.length;i++)if(C[i].toLowerCase()===p)return C[i];return null}var c=s?m(s):null;if(!s){var L=navigator.languages||[navigator.language];for(var j=0;j<L.length&&!c;j++)c=m(L[j]);}if(c&&c!=="en")location.replace(c+"/"+location.hash)}catch(e){}})();</script>
 </head>
@@ -183,11 +183,14 @@
         <div class="code"><pre><code>mkdir -p ~/.local/bin
 curl -fsSL -o ~/.local/bin/converter \
   https://github.com/Central-Control-Center/format-convert-service-release/releases/latest/download/converter
-chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" data-copied="Copied">Copy</button></div>
-        <div class="code"><pre><code>converter ~/photo.heic -to png
-converter ./photos -to webp
-converter formats heic
-converter lang ko</code></pre></div>
+chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" aria-label="Copy" title="Copy" data-copied="Copied"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></div>
+        <ul class="code code-lines">
+          <li><code>converter ~/photo.heic -to png</code><button class="copy" type="button" aria-label="Copy" title="Copy" data-copied="Copied"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter ./photos -to webp</code><button class="copy" type="button" aria-label="Copy" title="Copy" data-copied="Copied"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter formats heic</code><button class="copy" type="button" aria-label="Copy" title="Copy" data-copied="Copied"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter lang ko</code><button class="copy" type="button" aria-label="Copy" title="Copy" data-copied="Copied"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+        </ul>
+        <p class="visually-hidden" aria-live="polite" data-copy-status></p>
         <p class="small">Video uses the FFmpeg inside the installed Converter app, or ffmpeg from your PATH. HEIC, PSD, PDF and AI input work on macOS only.</p>
       </div>
     </div>
@@ -231,6 +234,6 @@ converter lang ko</code></pre></div>
     <p class="legal">© 2026 Converter · The FFmpeg bundled with the app is licensed under the GNU GPL v3. The exact build and source links are in the release notes. This site uses no cookies.</p>
   </div>
 </footer>
-<script src="./assets/site.js?v=fe45146ebb" defer></script>
+<script src="./assets/site.js?v=6a7ad1b85a" defer></script>
 </body>
 </html>

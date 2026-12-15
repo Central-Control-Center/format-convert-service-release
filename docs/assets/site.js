@@ -60,11 +60,25 @@
     });
   }
 
-  // 5) 설치 명령 복사
+  // 5) 명령 복사: 아이콘 버튼, 누르면 1.5초 동안 체크 표시 + 화면 읽기 프로그램에 "복사됨"
+  const status = document.querySelector("[data-copy-status]");
   for (const b of document.querySelectorAll(".copy")) {
-    const label = b.textContent;
+    const label = b.getAttribute("aria-label");
+    let timer;
     b.addEventListener("click", async () => {
-      try { await navigator.clipboard.writeText(b.previousElementSibling.textContent); b.textContent = b.dataset.copied; setTimeout(() => (b.textContent = label), 1500); } catch {}
+      const src = b.parentElement.querySelector("pre, code");
+      try {
+        await navigator.clipboard.writeText(src.textContent.trim());
+      } catch {
+        const r = document.createRange(); r.selectNodeContents(src);
+        const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+        try { document.execCommand("copy"); } catch {}
+        sel.removeAllRanges();
+      }
+      b.classList.add("copied"); b.setAttribute("aria-label", b.dataset.copied); b.title = b.dataset.copied;
+      if (status) status.textContent = b.dataset.copied;
+      clearTimeout(timer);
+      timer = setTimeout(() => { b.classList.remove("copied"); b.setAttribute("aria-label", label); b.title = label; if (status) status.textContent = ""; }, 1500);
     });
   }
 })();

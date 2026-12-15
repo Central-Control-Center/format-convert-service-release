@@ -59,7 +59,7 @@
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=fe45146ebb">
+<link rel="stylesheet" href="../assets/site.css?v=6a7ad1b85a">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Converter","operatingSystem":"macOS (Apple Silicon)","applicationCategory":"MultimediaApplication","description":"Конвертуйте фото, файли дизайну та відео просто на Mac. Перетягніть файли, виберіть формат — результат збережеться поруч з оригіналом. Нічого не завантажується в мережу. Поки що безкоштовно.","softwareVersion":"0.1.0","downloadUrl":"https://github.com/Central-Control-Center/format-convert-service-release/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"uk"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Це безкоштовно?","acceptedAnswer":{"@type":"Answer","text":"Так, поки що безкоштовно."}},{"@type":"Question","name":"Мої файли кудись надсилаються?","acceptedAnswer":{"@type":"Answer","text":"Ні. Уся конвертація відбувається на вашому Mac, і застосунок нікуди не надсилає файли. Реєстрація та вхід не потрібні."}},{"@type":"Question","name":"Чи буде попередження під час першого запуску?","acceptedAnswer":{"@type":"Answer","text":"Ні. Застосунок підписано Developer ID і нотаризовано Apple, тож він відкривається одразу. Завантаження можна перевірити за SHA256SUMS.txt у релізі."}},{"@type":"Question","name":"Чи працює на Windows або Mac з Intel?","acceptedAnswer":{"@type":"Answer","text":"Поки що ні. Зараз є застосунок для Mac з Apple Silicon і CLI для macOS та Linux."}},{"@type":"Question","name":"Мій файл Illustrator (AI) не конвертується.","acceptedAnswer":{"@type":"Answer","text":"Конвертуються лише файли AI, збережені з параметром «Створити PDF-сумісний файл». Збережіть файл в Illustrator ще раз з цим параметром."}},{"@type":"Question","name":"Як отримувати оновлення?","acceptedAnswer":{"@type":"Answer","text":"Нові версії з'являються на цій сторінці та на сторінці релізів. Автооновлень поки немає."}},{"@type":"Question","name":"Як повідомити про проблему?","acceptedAnswer":{"@type":"Answer","text":"Створіть issue в репозиторії на GitHub."}}]}]</script>
 
 </head>
@@ -183,11 +183,14 @@
         <div class="code"><pre><code>mkdir -p ~/.local/bin
 curl -fsSL -o ~/.local/bin/converter \
   https://github.com/Central-Control-Center/format-convert-service-release/releases/latest/download/converter
-chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" data-copied="Скопійовано">Копіювати</button></div>
-        <div class="code"><pre><code>converter ~/photo.heic -to png
-converter ./photos -to webp
-converter formats heic
-converter lang uk</code></pre></div>
+chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" aria-label="Копіювати" title="Копіювати" data-copied="Скопійовано"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></div>
+        <ul class="code code-lines">
+          <li><code>converter ~/photo.heic -to png</code><button class="copy" type="button" aria-label="Копіювати" title="Копіювати" data-copied="Скопійовано"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter ./photos -to webp</code><button class="copy" type="button" aria-label="Копіювати" title="Копіювати" data-copied="Скопійовано"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter formats heic</code><button class="copy" type="button" aria-label="Копіювати" title="Копіювати" data-copied="Скопійовано"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter lang uk</code><button class="copy" type="button" aria-label="Копіювати" title="Копіювати" data-copied="Скопійовано"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+        </ul>
+        <p class="visually-hidden" aria-live="polite" data-copy-status></p>
         <p class="small">Для відео використовується FFmpeg зі встановленого застосунку Converter або ffmpeg з PATH. Вхідні HEIC, PSD, PDF і AI працюють лише в macOS.</p>
       </div>
     </div>
@@ -231,6 +234,6 @@ converter lang uk</code></pre></div>
     <p class="legal">© 2026 Converter · FFmpeg у складі застосунку поширюється за ліцензією GNU GPL v3. Точна збірка та посилання на вихідний код — у примітках до випуску. Цей сайт не використовує cookie.</p>
   </div>
 </footer>
-<script src="../assets/site.js?v=fe45146ebb" defer></script>
+<script src="../assets/site.js?v=6a7ad1b85a" defer></script>
 </body>
 </html>

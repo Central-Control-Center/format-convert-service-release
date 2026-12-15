@@ -59,7 +59,7 @@
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=fe45146ebb">
+<link rel="stylesheet" href="../assets/site.css?v=6a7ad1b85a">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Converter","operatingSystem":"macOS (Apple Silicon)","applicationCategory":"MultimediaApplication","description":"Zet foto's, ontwerpbestanden en video's om op je Mac. Sleep bestanden erin, kies een formaat en het resultaat wordt naast het origineel bewaard. Er wordt niets geüpload. Voorlopig gratis.","softwareVersion":"0.1.0","downloadUrl":"https://github.com/Central-Control-Center/format-convert-service-release/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"nl"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is het gratis?","acceptedAnswer":{"@type":"Answer","text":"Ja, voorlopig is het gratis."}},{"@type":"Question","name":"Worden mijn bestanden ergens naartoe gestuurd?","acceptedAnswer":{"@type":"Answer","text":"Nee. Elke omzetting gebeurt op je Mac en de app stuurt je bestanden nergens heen. Je hoeft je niet te registreren of in te loggen."}},{"@type":"Question","name":"Zie ik een waarschuwing als ik hem voor het eerst open?","acceptedAnswer":{"@type":"Answer","text":"Nee. Hij is ondertekend met een Developer ID en notarieel bekrachtigd door Apple, dus hij opent meteen. Je kunt de download controleren met SHA256SUMS.txt in de release."}},{"@type":"Question","name":"Werkt het op Windows of Intel-Macs?","acceptedAnswer":{"@type":"Answer","text":"Nog niet. Voorlopig is er de app voor Macs met Apple silicon en de CLI voor macOS en Linux."}},{"@type":"Question","name":"Mijn Illustrator-bestand (AI) wordt niet omgezet.","acceptedAnswer":{"@type":"Answer","text":"Alleen AI-bestanden die zijn bewaard met de optie 'Pdf-compatibel bestand maken' kunnen worden omgezet. Bewaar het opnieuw in Illustrator met die optie aan."}},{"@type":"Question","name":"Hoe krijg ik updates?","acceptedAnswer":{"@type":"Answer","text":"Nieuwe versies verschijnen op deze pagina en op de releasepagina. Automatische updates zijn er nog niet."}},{"@type":"Question","name":"Hoe meld ik een probleem?","acceptedAnswer":{"@type":"Answer","text":"Maak een issue aan in de GitHub-repository."}}]}]</script>
 
 </head>
@@ -183,11 +183,14 @@
         <div class="code"><pre><code>mkdir -p ~/.local/bin
 curl -fsSL -o ~/.local/bin/converter \
   https://github.com/Central-Control-Center/format-convert-service-release/releases/latest/download/converter
-chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" data-copied="Gekopieerd">Kopieer</button></div>
-        <div class="code"><pre><code>converter ~/photo.heic -to png
-converter ./photos -to webp
-converter formats heic
-converter lang nl</code></pre></div>
+chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" aria-label="Kopieer" title="Kopieer" data-copied="Gekopieerd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></div>
+        <ul class="code code-lines">
+          <li><code>converter ~/photo.heic -to png</code><button class="copy" type="button" aria-label="Kopieer" title="Kopieer" data-copied="Gekopieerd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter ./photos -to webp</code><button class="copy" type="button" aria-label="Kopieer" title="Kopieer" data-copied="Gekopieerd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter formats heic</code><button class="copy" type="button" aria-label="Kopieer" title="Kopieer" data-copied="Gekopieerd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter lang nl</code><button class="copy" type="button" aria-label="Kopieer" title="Kopieer" data-copied="Gekopieerd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+        </ul>
+        <p class="visually-hidden" aria-live="polite" data-copy-status></p>
         <p class="small">Video gebruikt de FFmpeg uit de geïnstalleerde Converter-app, of ffmpeg uit je PATH. HEIC-, PSD-, PDF- en AI-invoer werkt alleen op macOS.</p>
       </div>
     </div>
@@ -231,6 +234,6 @@ converter lang nl</code></pre></div>
     <p class="legal">© 2026 Converter · De FFmpeg die bij de app zit, valt onder de GNU GPL v3. De exacte build en links naar de broncode staan in de release-opmerkingen. Deze site gebruikt geen cookies.</p>
   </div>
 </footer>
-<script src="../assets/site.js?v=fe45146ebb" defer></script>
+<script src="../assets/site.js?v=6a7ad1b85a" defer></script>
 </body>
 </html>

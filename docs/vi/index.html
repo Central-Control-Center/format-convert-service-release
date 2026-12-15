@@ -59,7 +59,7 @@
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=fe45146ebb">
+<link rel="stylesheet" href="../assets/site.css?v=6a7ad1b85a">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Converter","operatingSystem":"macOS (Apple Silicon)","applicationCategory":"MultimediaApplication","description":"Chuyển đổi ảnh, tệp thiết kế và video ngay trên Mac. Kéo tệp vào, chọn định dạng, kết quả được lưu cạnh tệp gốc. Không tải lên gì cả. Hiện đang miễn phí.","softwareVersion":"0.1.0","downloadUrl":"https://github.com/Central-Control-Center/format-convert-service-release/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"vi"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Có miễn phí không?","acceptedAnswer":{"@type":"Answer","text":"Có, hiện đang miễn phí."}},{"@type":"Question","name":"Tệp của tôi có bị gửi đi đâu không?","acceptedAnswer":{"@type":"Answer","text":"Không. Mọi chuyển đổi diễn ra trên Mac của bạn và ứng dụng không gửi tệp đi đâu cả. Không cần đăng ký hay đăng nhập."}},{"@type":"Question","name":"Lần đầu mở có thấy cảnh báo không?","acceptedAnswer":{"@type":"Answer","text":"Không. Ứng dụng được ký bằng Developer ID và được Apple công chứng nên mở được ngay. Bạn có thể kiểm tra tệp tải về bằng SHA256SUMS.txt trong bản phát hành."}},{"@type":"Question","name":"Có chạy trên Windows hoặc Mac Intel không?","acceptedAnswer":{"@type":"Answer","text":"Chưa. Hiện có ứng dụng cho Mac Apple Silicon và CLI cho macOS và Linux."}},{"@type":"Question","name":"Tệp Illustrator (AI) của tôi không chuyển được.","acceptedAnswer":{"@type":"Answer","text":"Chỉ chuyển được tệp AI lưu với tùy chọn \"PDF compatible\". Hãy lưu lại trong Illustrator với tùy chọn này bật."}},{"@type":"Question","name":"Làm sao để nhận bản cập nhật?","acceptedAnswer":{"@type":"Answer","text":"Phiên bản mới xuất hiện trên trang này và trang phát hành. Chưa có cập nhật tự động."}},{"@type":"Question","name":"Làm sao để báo lỗi?","acceptedAnswer":{"@type":"Answer","text":"Tạo một issue trong kho GitHub."}}]}]</script>
 
 </head>
@@ -183,11 +183,14 @@
         <div class="code"><pre><code>mkdir -p ~/.local/bin
 curl -fsSL -o ~/.local/bin/converter \
   https://github.com/Central-Control-Center/format-convert-service-release/releases/latest/download/converter
-chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" data-copied="Đã sao chép">Sao chép</button></div>
-        <div class="code"><pre><code>converter ~/photo.heic -to png
-converter ./photos -to webp
-converter formats heic
-converter lang vi</code></pre></div>
+chmod +x ~/.local/bin/converter</code></pre><button class="copy" type="button" aria-label="Sao chép" title="Sao chép" data-copied="Đã sao chép"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></div>
+        <ul class="code code-lines">
+          <li><code>converter ~/photo.heic -to png</code><button class="copy" type="button" aria-label="Sao chép" title="Sao chép" data-copied="Đã sao chép"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter ./photos -to webp</code><button class="copy" type="button" aria-label="Sao chép" title="Sao chép" data-copied="Đã sao chép"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter formats heic</code><button class="copy" type="button" aria-label="Sao chép" title="Sao chép" data-copied="Đã sao chép"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+          <li><code>converter lang vi</code><button class="copy" type="button" aria-label="Sao chép" title="Sao chép" data-copied="Đã sao chép"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="12" height="12" x="9" y="9" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></li>
+        </ul>
+        <p class="visually-hidden" aria-live="polite" data-copy-status></p>
         <p class="small">Video dùng FFmpeg trong ứng dụng Converter đã cài, hoặc ffmpeg trong PATH. Đầu vào HEIC, PSD, PDF và AI chỉ hoạt động trên macOS.</p>
       </div>
     </div>
@@ -231,6 +234,6 @@ converter lang vi</code></pre></div>
     <p class="legal">© 2026 Converter · FFmpeg đi kèm ứng dụng được cấp phép theo GNU GPL v3. Bản dựng cụ thể và liên kết mã nguồn có trong ghi chú phát hành. Trang này không dùng cookie.</p>
   </div>
 </footer>
-<script src="../assets/site.js?v=fe45146ebb" defer></script>
+<script src="../assets/site.js?v=6a7ad1b85a" defer></script>
 </body>
 </html>

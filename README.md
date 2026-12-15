@@ -22,7 +22,7 @@
 
 - **여러 파일을 한 번에:** 파일 여러 개나 폴더째로 넣어도 돼요. 파일마다 바꿀 형식을 따로 고를 수 있어요.
 - **형식은 알아서 알아봐요:** 확장자가 아니라 파일 내용으로 원래 형식을 알아내고, 자주 쓰는 변환을 추천해 줘요.
-- **내 Mac 안에서만 변환:** 업로드도, 가입도 없어요.
+- **내 Mac 안에서만 변환:** 업로드도, 가입도 없어요. 지금은 무료예요.
 - **저장 위치와 묶기:** 원본 옆이나 원하는 폴더에 저장하고, 결과를 zip 하나로 묶을 수도 있어요. 변환 없이 폴더만 압축하는 기능도 있어요.
 - **34개 언어와 다크 모드:** macOS 언어를 따라가고, 메뉴 막대의 언어 메뉴에서 바꿀 수 있어요.
 - **처음 쓰는 사람도 쉽게:** 처음 실행하면 사용법 안내가 나오고, 도움말 메뉴에서 다시 볼 수 있어요.
@@ -89,6 +89,8 @@ converter help                        # 사용법
 
 ## 자주 묻는 질문
 
+**무료인가요?** 네, 지금은 무료예요. 바뀌게 되면 미리 알려 드릴게요.
+
 **파일이 어딘가로 전송되나요?** 아니요. 변환은 모두 내 Mac에서 이뤄지고, 앱은 파일을 외부로 보내지 않아요.
 
 **Windows나 Intel Mac용은 있나요?** 아직 없어요. 지금은 Apple Silicon Mac용 앱과 macOS·Linux용 CLI만 있어요.
@@ -134,7 +136,7 @@ Drop files in, pick a format, and the results are saved next to the originals. E
 
 - **Many files at once:** add several files or whole folders, and choose a target format for each file.
 - **Knows the format:** it reads the file's contents, not just its extension, and suggests common conversions.
-- **Stays on your Mac:** no uploads, no account.
+- **Stays on your Mac:** no uploads, no account. Free for now.
 - **Save where you want:** next to the original or in another folder, optionally bundled into one zip. You can also zip a folder without converting.
 - **34 languages and dark mode:** follows your macOS language, or pick one from the Language menu in the menu bar.
 - **Easy to start:** a short guide appears on first launch. Replay it from the Help menu.
@@ -195,6 +197,8 @@ converter help                        # usage
 - HEIC, PSD, PDF and AI input use macOS `sips`, so they work on macOS only. Linux supports the other formats. Windows is not supported yet.
 
 ## FAQ
+
+**Is it free?** Yes, it's free for now. If that changes, we'll say so ahead of time.
 
 **Are my files sent anywhere?** No. All conversion happens on your Mac, and the app doesn't send your files anywhere.
 

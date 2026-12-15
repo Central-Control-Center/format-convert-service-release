@@ -89,7 +89,7 @@ converter help                        # 사용법
 
 ## 자주 묻는 질문
 
-**무료인가요?** 네, 지금은 무료예요. 바뀌게 되면 미리 알려 드릴게요.
+**무료인가요?** 네, 지금은 무료예요.
 
 **파일이 어딘가로 전송되나요?** 아니요. 변환은 모두 내 Mac에서 이뤄지고, 앱은 파일을 외부로 보내지 않아요.
 
@@ -198,7 +198,7 @@ converter help                        # usage
 
 ## FAQ
 
-**Is it free?** Yes, it's free for now. If that changes, we'll say so ahead of time.
+**Is it free?** Yes, it's free for now.
 
 **Are my files sent anywhere?** No. All conversion happens on your Mac, and the app doesn't send your files anywhere.
 

@@ -10,12 +10,13 @@
 <p align="center">
   <a href="https://github.com/Central-Control-Center/format-convert-service-release/releases/latest"><b>Mac용 다운로드 (Apple Silicon)</b></a>
   · <a href="#cli-설치">명령줄 도구(CLI)</a>
+  · <a href="https://central-control-center.github.io/format-convert-service-release/ko/">소개 페이지</a>
   · <a href="https://github.com/Central-Control-Center/format-convert-service-release/releases">릴리스 노트</a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/app-ko-dark-progress.png">
-  <img alt="Converter 앱에서 HEIC, PNG, MOV, MP4, PSD, AI 파일 7개를 한 번에 변환하는 화면" src="assets/screenshots/app-ko-light-progress.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/app-ko-dark-list.webp">
+  <img alt="Converter 앱에서 HEIC, PNG, MOV, MP4, PSD, AI 파일 7개를 한 번에 변환하는 화면" src="assets/screenshots/app-ko-light-list.webp">
 </picture>
 
 ## 이런 점이 좋아요
@@ -29,8 +30,8 @@
 - **터미널에서도:** 같은 변환 엔진을 쓰는 `converter` 명령어가 있어요.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/app-ko-dark-empty.png">
-  <img alt="Converter 첫 화면: 파일을 끌어다 놓는 영역과, 무엇을 무엇으로 바꿀 수 있는지 보여 주는 형식 목록" src="assets/screenshots/app-ko-light-empty.png" width="640">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/app-ko-dark-empty.webp">
+  <img alt="Converter 첫 화면: 파일을 끌어다 놓는 영역과, 무엇을 무엇으로 바꿀 수 있는지 보여 주는 형식 목록" src="assets/screenshots/app-ko-light-empty.webp" width="640">
 </picture>
 
 ## 지원 형식
@@ -99,7 +100,7 @@ converter help                        # 사용법
 
 ## 이 저장소에 대해
 
-Converter 앱과 CLI를 배포하는 저장소예요. 소스 코드는 여기에 없어요.
+Converter 앱과 CLI를 배포하는 저장소예요. 소스 코드는 여기에 없어요. `docs/`는 [소개 페이지](https://central-control-center.github.io/format-convert-service-release/)로, 새 버전을 낼 때 함께 갱신돼요.
 
 ## 서드파티 소프트웨어 (FFmpeg, GPLv3)
 
@@ -124,12 +125,13 @@ Drop files in, pick a format, and the results are saved next to the originals. E
 <p align="center">
   <a href="https://github.com/Central-Control-Center/format-convert-service-release/releases/latest"><b>Download for Mac (Apple Silicon)</b></a>
   · <a href="#install-the-cli">Command-line tool (CLI)</a>
+  · <a href="https://central-control-center.github.io/format-convert-service-release/">Website</a>
   · <a href="https://github.com/Central-Control-Center/format-convert-service-release/releases">Release notes</a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/app-en-dark-empty.png">
-  <img alt="Converter's start screen: a drop area for files and a list showing what each format can be converted into" src="assets/screenshots/app-en-light-empty.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/app-en-dark-list.webp">
+  <img alt="Converter converting seven HEIC, PNG, MOV, MP4, PSD and AI files at once" src="assets/screenshots/app-en-light-list.webp">
 </picture>
 
 ## Why Converter
@@ -208,7 +210,7 @@ converter help                        # usage
 
 ## About this repository
 
-This repository distributes the Converter app and CLI. The source code is not here.
+This repository distributes the Converter app and CLI. The source code is not here. `docs/` is the [website](https://central-control-center.github.io/format-convert-service-release/), updated with each release.
 
 ## Third-party software (FFmpeg, GPLv3)
 

@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/Central-Control-Center/format-convert-service-release/releases/latest"><b>Mac용 다운로드 (Apple Silicon)</b></a>
   · <a href="#cli-설치">명령줄 도구(CLI)</a>
-  · <a href="https://central-control-center.github.io/format-convert-service-release/ko/">소개 페이지</a>
+  · <a href="https://format-converter.project-hh.com/ko/">소개 페이지</a>
   · <a href="https://github.com/Central-Control-Center/format-convert-service-release/releases">릴리스 노트</a>
 </p>
 
@@ -100,7 +100,7 @@ converter help                        # 사용법
 
 ## 이 저장소에 대해
 
-Converter 앱과 CLI를 배포하는 저장소예요. 소스 코드는 여기에 없어요. `docs/`는 [소개 페이지](https://central-control-center.github.io/format-convert-service-release/)로, 새 버전을 낼 때 함께 갱신돼요.
+Converter 앱과 CLI를 배포하는 저장소예요. 소스 코드는 여기에 없어요. `docs/`는 [소개 페이지](https://format-converter.project-hh.com/)로, 새 버전을 낼 때 함께 갱신돼요.
 
 ## 서드파티 소프트웨어 (FFmpeg, GPLv3)
 
@@ -125,7 +125,7 @@ Drop files in, pick a format, and the results are saved next to the originals. E
 <p align="center">
   <a href="https://github.com/Central-Control-Center/format-convert-service-release/releases/latest"><b>Download for Mac (Apple Silicon)</b></a>
   · <a href="#install-the-cli">Command-line tool (CLI)</a>
-  · <a href="https://central-control-center.github.io/format-convert-service-release/">Website</a>
+  · <a href="https://format-converter.project-hh.com/">Website</a>
   · <a href="https://github.com/Central-Control-Center/format-convert-service-release/releases">Release notes</a>
 </p>
 
@@ -210,7 +210,7 @@ converter help                        # usage
 
 ## About this repository
 
-This repository distributes the Converter app and CLI. The source code is not here. `docs/` is the [website](https://central-control-center.github.io/format-convert-service-release/), updated with each release.
+This repository distributes the Converter app and CLI. The source code is not here. `docs/` is the [website](https://format-converter.project-hh.com/), updated with each release.
 
 ## Third-party software (FFmpeg, GPLv3)
 
